@@ -1,0 +1,25 @@
+---
+layout: null
+---
+# {{ site.title }} — Tam Metin Arşivi
+
+> {{ site.description }}
+
+- **Yazar:** {{ site.author }}
+- **ORCID:** 0009-0000-6293-8385
+- **Lisans:** Creative Commons Attribution 4.0 International (CC BY 4.0)
+- **Resmî Web Sitesi:** {{ '/' | absolute_url }}
+- **Yasal Uyarı:** {{ '/yasal-uyari.html' | absolute_url }}
+
+---
+{% assign archive_pages = site.pages | where_exp: "item", "item.name contains '-UTC3.md'" | sort: "name" | reverse -%}
+{% for post in archive_pages -%}
+{% assign p = post.name | remove: '.md' | split: '-' %}
+## {{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}
+- **Kalıcı Bağlantı:** {{ post.url | absolute_url }}
+- **Arşiv Kaydı:** {{ post.name | remove: '.md' }}
+
+{{ post.content }}
+
+---
+{% endfor %}
