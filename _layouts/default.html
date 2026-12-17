@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | absolute_url }}">
     {% if page.name contains '-UTC3.md' %}
       {% assign p = page.name | remove: '.md' | split: '-' %}
       <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }} | {{ site.title }}</title>
@@ -13,6 +14,28 @@
       <meta property="og:title" content="{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}">
       <meta property="og:description" content="{{ site.description }}">
       <meta name="description" content="{{ site.description }}">
+      <script type="application/ld+json">
+      {
+        "@context": "{{ 'https://' | append: 'schema.org' }}",
+        "@type": "Article",
+        "headline": "{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}",
+        "url": "{{ page.url | absolute_url }}",
+        "datePublished": "{{ p[0] }}-{{ p[1] }}-{{ p[2] }}T{{ p[3] }}:{{ p[4] }}:00+03:00",
+        "dateModified": "{{ p[0] }}-{{ p[1] }}-{{ p[2] }}T{{ p[3] }}:{{ p[4] }}:00+03:00",
+        "inLanguage": "tr",
+        "license": "{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}",
+        "author": {
+          "@type": "Person",
+          "name": "{{ site.author }}",
+          "sameAs": "{{ 'https://' | append: 'orcid.org/0009-0000-6293-8385' }}"
+        },
+        "isPartOf": {
+          "@type": "Collection",
+          "name": "{{ site.description }}",
+          "url": "{{ '/' | absolute_url }}"
+        }
+      }
+      </script>
     {% else %}
       {% seo %}
     {% endif %}
@@ -27,7 +50,7 @@
       {% endif %}
       {{ content }}
       <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Lisans: <a href="{{ 'https://creativecommons.org' | append: '/licenses/by/4.0/' }}">CC BY 4.0</a> · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
+        <a href="{{ '/yasal-uyari.html' | relative_url }}">Yasal Uyarı</a> · Lisans: <a href="{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}">CC BY 4.0</a> · This site is open source. <a href="{{ site.github.repository_url }}/edit/main/{{ page.path }}">Improve this page</a>.
       </div>
     </div>
   </body>
