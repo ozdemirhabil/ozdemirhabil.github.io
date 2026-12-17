@@ -10,6 +10,7 @@ layout: null
 - **Lisans:** Creative Commons Attribution 4.0 International (CC BY 4.0)
 - **Resmî Web Sitesi:** {{ '/' | absolute_url }}
 - **RSS / Atom Akışı:** {{ '/feed.xml' | absolute_url }}
+- **Tam Metin Arşivi:** {{ '/llms-full.txt' | absolute_url }}
 - **Site Haritası:** {{ '/sitemap.xml' | absolute_url }}
 - **Kalıcı Arşiv (Zenodo DOI):** 10.5281/zenodo.24657454
 
