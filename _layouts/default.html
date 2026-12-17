@@ -4,7 +4,18 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    {% seo %}
+    {% if page.name contains '-UTC3.md' %}
+      {% assign p = page.name | remove: '.md' | split: '-' %}
+      <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}:{{ p[4] }} | {{ site.title }}</title>
+      <link rel="canonical" href="{{ page.url | absolute_url }}">
+      <meta property="og:type" content="article">
+      <meta property="og:url" content="{{ page.url | absolute_url }}">
+      <meta property="og:title" content="{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}:{{ p[4] }}">
+      <meta property="og:description" content="{{ site.description }}">
+      <meta name="description" content="{{ site.description }}">
+    {% else %}
+      {% seo %}
+    {% endif %}
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
   </head>
