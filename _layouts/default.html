@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% if page.name contains '-UTC3.md' %}
       {% assign p = page.name | remove: '.md' | split: '-' %}
-      <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}:{{ p[4] }} | {{ site.title }}</title>
+      <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }} | {{ site.title }}</title>
       <link rel="canonical" href="{{ page.url | absolute_url }}">
       <meta property="og:type" content="article">
       <meta property="og:url" content="{{ page.url | absolute_url }}">
-      <meta property="og:title" content="{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}:{{ p[4] }}">
+      <meta property="og:title" content="{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}">
       <meta property="og:description" content="{{ site.description }}">
       <meta name="description" content="{{ site.description }}">
     {% else %}
