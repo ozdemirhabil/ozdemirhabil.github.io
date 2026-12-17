@@ -8,6 +8,7 @@ Software Heritage: [archive.softwareheritage.org](https://archive.softwareherita
 
 ---
 
+* [2026-12-17-12-17-UTC3](2026-12-17-12-17-UTC3.md)
 * [2026-12-16-13-39-UTC3](2026-12-16-13-39-UTC3.md)
 * [2026-12-15-10-11-UTC3](2026-12-15-10-11-UTC3.md)
 * [2026-12-14-15-56-UTC3](2026-12-14-15-56-UTC3.md)
