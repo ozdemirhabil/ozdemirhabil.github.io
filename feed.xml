@@ -1,0 +1,27 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="{{ 'http://' | append: 'www.w3.org/2005/Atom' }}" xml:lang="tr">
+  <title>{{ site.title | xml_escape }}</title>
+  <subtitle>{{ site.description | xml_escape }}</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml"/>
+  <link href="{{ '/' | absolute_url }}" rel="alternate" type="text/html"/>
+  <id>{{ '/' | absolute_url }}</id>
+  <updated>{{ site.time | date_to_xmlschema }}</updated>
+  <author>
+    <name>{{ site.author | xml_escape }}</name>
+    <uri>{{ 'https://' | append: 'orcid.org/0009-0000-6293-8385' }}</uri>
+  </author>
+  {% assign archive_pages = site.pages | where_exp: "item", "item.name contains '-UTC3.md'" | sort: "name" | reverse %}
+  {% for post in archive_pages %}
+    {% assign p = post.name | remove: '.md' | split: '-' %}
+    <entry>
+      <title>{{ p[2] }}.{{ p[1] }}.{{ p[0] }} · {{ p[3] }}.{{ p[4] }}</title>
+      <link href="{{ post.url | absolute_url }}" rel="alternate" type="text/html"/>
+      <id>{{ post.url | absolute_url }}</id>
+      <updated>{{ p[0] }}-{{ p[1] }}-{{ p[2] }}T{{ p[3] }}:{{ p[4] }}:00+03:00</updated>
+      <content type="html">{{ post.content | markdownify | xml_escape }}</content>
+    </entry>
+  {% endfor %}
+</feed>
