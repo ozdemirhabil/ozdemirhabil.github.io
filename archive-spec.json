@@ -1,0 +1,73 @@
+---
+layout: null
+---
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "Habil Özdemir Permanent Digital Archive Architecture Specification",
+  "version": "1.0.0",
+  "inLanguage": ["en", "tr"],
+  "author": {
+    "@type": "Person",
+    "name": "Habil Özdemir",
+    "identifier": "{{ 'https://' | append: 'orcid.org/0009-0000-6293-8385' }}",
+    "url": "{{ '/' | absolute_url }}"
+  },
+  "license": "{{ 'https://' | append: 'creativecommons.org/licenses/by/4.0/' }}",
+  "core_philosophy": {
+    "model": "POSSE (Publish on your Own Site, Syndicate Elsewhere)",
+    "design_goal": "Zero-maintenance, platform-independent, century-scale preservation of long-form essays and short aphorisms without database dependencies or commercial platform lock-in.",
+    "vitrinless_vault_pattern": "The root landing page (README.md) acts strictly as an identity and institutional seal cover rather than a chronological feed, eliminating publishing pressure while exposing full content via /arsiv, feed.xml, llms.txt, and llms-full.txt.",
+    "content_unity": "All entries use identical timestamped filenames regardless of length (from single-sentence aphorisms to multi-thousand-word essays) and carry no social media platform labels to preserve timelessness."
+  },
+  "naming_convention": {
+    "pattern": "YYYY-MM-DD-HH-MM-UTC3.md",
+    "timezone": "UTC+03:00",
+    "zero_padding": "Mandatory two-digit month, day, hour, and minute (01-09 included) for strict lexicographical and chronological sorting.",
+    "front_matter_policy": "None required in content files; date, time, title, canonical URL, Open Graph tags, and Schema.org JSON-LD metadata are dynamically derived from the filename by _layouts/default.html."
+  },
+  "repository_architecture": {
+    "_config.yml": "Jekyll configuration enabling jekyll-sitemap and jekyll-seo-tag with Turkish locale (lang: tr) and ORCID/GitHub social identity links.",
+    "README.md": "Minimalist root cover displaying GitHub, ORCID, Zenodo DOI, Software Heritage, and /arsiv links.",
+    "arsiv.md": "Auto-generated reverse-chronological directory (/arsiv) preventing orphan-page SEO decay without bloating the root page.",
+    "_layouts/default.html": "HTML5 layout template injecting dynamic TDK-formatted Turkish timestamps (DD.MM.YYYY · HH.MM), ISO 8601 dates, Schema.org JSON-LD, Open Graph tags, and feed/LLM discovery links.",
+    "_includes/head-custom.html": "Custom head partial injecting JSON-LD structured data and discovery links.",
+    "feed.xml": "Unlimited W3C-valid Atom 1.0 full-text syndication feed.",
+    "llms.txt": "llmstxt.org compliant entry index, citation rules, and record directory for AI agents.",
+    "llms-full.txt": "Single-file concatenated full-text Markdown corpus for single-request LLM ingestion.",
+    "archive-spec.json": "Machine-readable architectural specification describing the system design, webhook automation, and preservation workflow for AI agents.",
+    "robots.txt": "Open crawler policy (Allow: /) declaring the XML sitemap location.",
+    "sitemap.xml": "Auto-generated XML sitemap built by jekyll-sitemap for search engine indexing.",
+    "google61df0edbfa5fa98d.html": "Google Search Console site ownership verification file.",
+    "yasal-uyari.md": "Legal notice defining CC BY 4.0 terms, disclaimers, and moral rights under Turkish Law No. 5846 (FSEK).",
+    "LICENSE": "Full Creative Commons Attribution 4.0 International (CC BY 4.0) legal code.",
+    "CITATION.cff": "Standard academic dataset citation metadata (CFF 1.2.0) enabling native GitHub and Software Heritage BibTeX/CSL-JSON citations.",
+    ".zenodo.json": "Metadata configuration for automated Zenodo scientific archival deposits.",
+    ".github/workflows/": "GitHub Actions workflow automatically creating UTC+3 timestamped releases (vYYYY.MM.DD-HHMMSS) on every push to main.",
+    "github_webhooks": "Repository webhook integration listening for GitHub release events and notifying CERN Zenodo to automatically ingest, package, and mint a new versioned DOI snapshot."
+  },
+  "ai_crawling_and_citation_policy": {
+    "robots_txt": "Allow: / (Full open access aligned with CC BY 4.0 to enable direct primary-source reading and accurate attribution by AI systems).",
+    "attribution_requirements": "Requires author name (Habil Özdemir), canonical source URL, CC BY 4.0 license notice, preservation of original context, and respect for moral rights under Turkish Law No. 5846."
+  },
+  "preservation_chain": [
+    {
+      "layer": 1,
+      "system": "GitHub & GitHub Pages",
+      "url": "{{ 'https://' | append: 'github.com/' | append: 'ozdemirhabil/ozdemirhabil.github.io' }}",
+      "role": "Primary cryptographic Git version control, automated release tagging via GitHub Actions, webhook event dispatch, and static web hosting."
+    },
+    {
+      "layer": 2,
+      "system": "CERN Zenodo",
+      "identifier": "{{ 'https://' | append: 'doi.org/10.5281/zenodo.24657454' }}",
+      "role": "Automated versioned scientific archival snapshot triggered via GitHub Webhooks upon every release event."
+    },
+    {
+      "layer": 3,
+      "system": "UNESCO Software Heritage",
+      "url": "{{ 'https://' | append: 'archive.softwareheritage.org/browse/origin/directory/?origin_url=https://' | append: 'github.com/' | append: 'ozdemirhabil/ozdemirhabil.github.io' }}",
+      "role": "Universal source-code and text preservation with intrinsic SWHID cryptographic hashes."
+    }
+  ]
+}
