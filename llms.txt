@@ -11,6 +11,7 @@ layout: null
 - **Resmî Web Sitesi:** {{ '/' | absolute_url }}
 - **RSS / Atom Akışı:** {{ '/feed.xml' | absolute_url }}
 - **Tam Metin Arşivi:** {{ '/llms-full.txt' | absolute_url }}
+- **Sistem Mimarisi (Yapay Zekâ Spesifikasyonu):** {{ '/archive-spec.json' | absolute_url }}
 - **Site Haritası:** {{ '/sitemap.xml' | absolute_url }}
 - **Kalıcı Arşiv (Zenodo DOI):** 10.5281/zenodo.24657454
 
