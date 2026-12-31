@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <style>
-      .kar { color: #5DADE2; opacity: 0.7; position: fixed; top: -5%; pointer-events: none; animation: yagis 10s linear infinite; }
-      @keyframes yagis { to { top: 105%; } }
-      .kar:nth-of-type(1) { left: 2%; animation-delay: 0s; }
-      .kar:nth-of-type(2) { left: 6%; animation-delay: 4s; }
-      .kar:nth-of-type(3) { left: 93%; animation-delay: 2s; }
-      .kar:nth-of-type(4) { left: 97%; animation-delay: 6s; }
-    </style>
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      {{ content }}
-    </div>
-    <div class="kar">❄</div><div class="kar">❄</div><div class="kar">❄</div><div class="kar">❄</div>
-  </body>
-</html>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<style>
+  .k { color: #5DADE2; opacity: .35; font-size: .9em; position: fixed; top: -2em; pointer-events: none; animation: y 14s linear infinite }
+  @keyframes y { to { transform: translateY(105vh) } }
+  .k:nth-child(1) { left: 8%; animation-delay: 0s }
+  .k:nth-child(2) { left: 18%; animation-delay: 5s }
+  .k:nth-child(3) { left: 28%; animation-delay: 2s }
+  .k:nth-child(4) { left: 38%; animation-delay: 8s }
+  .k:nth-child(5) { left: 48%; animation-delay: 1s }
+  .k:nth-child(6) { left: 58%; animation-delay: 6s }
+  .k:nth-child(7) { left: 68%; animation-delay: 3s }
+  .k:nth-child(8) { left: 78%; animation-delay: 9s }
+  .k:nth-child(9) { left: 88%; animation-delay: 4s }
+  .k:nth-child(10) { left: 95%; animation-delay: 7s }
+</style>
+<div class="k">❄</div><div class="k">❄</div><div class="k">❄</div><div class="k">❄</div><div class="k">❄</div>
+<div class="k">❄</div><div class="k">❄</div><div class="k">❄</div><div class="k">❄</div><div class="k">❄</div>
+<div class="container-lg px-3 my-5 markdown-body">{{ content }}</div>
