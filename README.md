@@ -1,6 +1,6 @@
 # Habil Özdemir
 
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6293--8385-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6293-8385) [![DOI](https://zenodo.org/badge/github/1509929563.svg)](https://doi.org/10.5281/zenodo.25840884) [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/ozdemirhabil/ozdemirhabil.github.io/)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ozdemirhabil/ozdemirhabil.github.io) [![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-Archived-blue?logo=internetarchive&logoColor=white)](https://web.archive.org/web/*/https://ozdemirhabil.github.io/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6293--8385-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6293-8385) [![DOI](https://zenodo.org/badge/github/1509929563.svg)](https://doi.org/10.5281/zenodo.25840884) [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/ozdemirhabil/ozdemirhabil.github.io/)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ozdemirhabil/ozdemirhabil.github.io) [![Wayback Machine](https://img.shields.io/badge/Wayback_Machine-archived-blue?logo=internetarchive&logoColor=white)](https://web.archive.org/web/*/https://ozdemirhabil.github.io/)
 
 <h2 id="graham-priest-mantik">Graham Priest, Mantık</h2>
 
