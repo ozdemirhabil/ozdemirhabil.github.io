@@ -1,3 +1,5 @@
+# Okuma Notları
+
 <h2 id="graham-priest-mantik">Graham Priest, Mantık</h2>
 
 * Graham Priest *Mantık* adlı eserinde (çev. Işıl Bayar Bravo, Türkiye İş Bankası Kültür Yayınları, 2025) şöyle diyor: "Holmes bu tür çıkarımlara tümdengelim demeyi alışkanlık hâline getirmiş olsa da bunlar tümevarımsal çıkarımlardır." (s. 98) Sherlock Holmes, çoğunlukla tümevarım, abdüksiyon kullanmıştır.
