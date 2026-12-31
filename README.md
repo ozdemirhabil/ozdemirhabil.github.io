@@ -1,6 +1,6 @@
 # Habil Özdemir
 
-[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/ozdemirhabil/ozdemirhabil.github.io/)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ozdemirhabil/ozdemirhabil.github.io) [![DOI](https://zenodo.org/badge/github/1509929563.svg)](https://doi.org/10.5281/zenodo.25840884)
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/ozdemirhabil/ozdemirhabil.github.io/)](https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/ozdemirhabil/ozdemirhabil.github.io) [![DOI](https://zenodo.org/badge/github/1509929563.svg)](https://doi.org/10.5281/zenodo.25840884) [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--6293--8385-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0000-6293-8385)
 
 <h2 id="graham-priest-mantik">Graham Priest, Mantık</h2>
 
