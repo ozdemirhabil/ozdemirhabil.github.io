@@ -1,6 +1,4 @@
-# Okuma Notları
-
-Habil Özdemir
+# Habil Özdemir
 
 <h2 id="graham-priest-mantik">Graham Priest, Mantık</h2>
 
