@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <style>
+      .kar { color: #5DADE2; opacity: 0.7; position: fixed; top: -5%; pointer-events: none; animation: yagis 10s linear infinite; }
+      @keyframes yagis { to { top: 105%; } }
+      .kar:nth-of-type(1) { left: 2%; animation-delay: 0s; }
+      .kar:nth-of-type(2) { left: 6%; animation-delay: 4s; }
+      .kar:nth-of-type(3) { left: 93%; animation-delay: 2s; }
+      .kar:nth-of-type(4) { left: 97%; animation-delay: 6s; }
+    </style>
+  </head>
+  <body>
+    <div class="container-lg px-3 my-5 markdown-body">
+      {{ content }}
+    </div>
+    <div class="kar">❄</div><div class="kar">❄</div><div class="kar">❄</div><div class="kar">❄</div>
+  </body>
+</html>
