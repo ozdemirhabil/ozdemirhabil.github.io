@@ -7,6 +7,6 @@
 * Graham Priest *Mantık* adlı eserinde (çev. Işıl Bayar Bravo, Türkiye İş Bankası Kültür Yayınları, 2025) şöyle diyor: "Holmes bu tür çıkarımlara tümdengelim demeyi alışkanlık hâline getirmiş olsa da bunlar tümevarımsal çıkarımlardır." (s. 98) Sherlock Holmes, çoğunlukla tümevarım, abdüksiyon kullanmıştır.
 * Eserin devamında: "Batı mantığındaki ikinci büyüme dönemi Orta Çağ'ın başlarında İbn Rüşd (Averroes, 1126-1198) gibi Arap filozoflarla başlar ama 12. yüzyıl ile 14. yüzyıl arasında Paris ve Oxford gibi Orta Çağ Avrupası'nın üniversitelerinde gelişir." (s. 146) Avrupa merkezci bir yaklaşımla İslam mantık geleneği indirgenmiş.
 * "Leibniz Yasası: İki nesne özdeşse birinin herhangi bir özelliği diğerinin de özelliğidir." (s. 159)
-* *Modus ponens*, "*a*, *a* → *c* / *c*" çıkarım biçimi olarak tanımlanmış. (s. 160)
+* *Modus ponens*, "*a*, *a* → *c* / *c*" çıkarım biçimi olarak tanımlanmış. (s. 160) Eğer a doğruysa "a ise c" ise c de doğrudur.
 
 <!-- Mükemmelin sonu hiçliktir. -->
