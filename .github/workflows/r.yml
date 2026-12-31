@@ -22,5 +22,5 @@ jobs:
           V=$(git describe --tags --abbrev=0 2>/dev/null || echo "v1.1.0")
           IFS='.' read -r A B C <<< "${V#v}"
           gh release create "v$A.$B.$((C+1))" --generate-notes
-          sleep 60
-      - run: curl -s -L -X POST -A "Mozilla/5.0" -d "url=https://ozdemirhabil.github.io/" "https://web.archive.org/save" > /dev/null
+      - if: github.event_name == 'schedule'
+        run: curl -s -L -X POST -A "Mozilla/5.0" -d "url=https://ozdemirhabil.github.io/" "https://web.archive.org/save" > /dev/null
