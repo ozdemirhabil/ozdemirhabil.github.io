@@ -1,6 +1,8 @@
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 21,2,7,12,17 * * *'
 
 permissions:
   contents: write
@@ -9,12 +11,16 @@ jobs:
   r:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - if: github.event_name == 'push'
+        uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - env:
+      - if: github.event_name == 'push'
+        env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           V=$(git describe --tags --abbrev=0 2>/dev/null || echo "v1.1.0")
           IFS='.' read -r A B C <<< "${V#v}"
           gh release create "v$A.$B.$((C+1))" --generate-notes
+          sleep 60
+      - run: curl -s -L -X POST -A "Mozilla/5.0" -d "url=https://ozdemirhabil.github.io/" "https://web.archive.org/save" > /dev/null
