@@ -1,11 +1,2 @@
-url: "https://ozdemirhabil.github.io"
 lang: tr-TR
 author: Habil Özdemir
-social:
-  name: Habil Özdemir
-  links:
-    - "https://github.com/ozdemirhabil"
-    - "https://orcid.org/0009-0000-6293-8385"
-plugins:
-  - jekyll-sitemap
-  - jekyll-seo-tag
