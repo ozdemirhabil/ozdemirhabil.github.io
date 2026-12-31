@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: dataset
+message: "Bu arşive atıf yapmak için lütfen aşağıdaki bilgileri kullanın."
+title: "Habil Özdemir Arşivi"
+authors:
+  - family-names: "Özdemir"
+    given-names: "Habil"
+    orcid: "https://orcid.org/0009-0000-6293-8385"
+url: "https://ozdemirhabil.github.io"
+repository-code: "https://github.com/ozdemirhabil/ozdemirhabil.github.io"
+license: "CC-BY-4.0"
+doi: "10.5281/zenodo.24657454"
