@@ -9,4 +9,4 @@
 * "Leibniz Yasası: İki nesne özdeşse birinin herhangi bir özelliği diğerinin de özelliğidir." (s. 159)
 * *Modus ponens*, "*a*, *a* → *c* / *c*" çıkarım biçimi olarak tanımlanmış. (s. 160) Eğer *a* doğruysa "*a* ise *c*" ise *c* de doğrudur.
 
-<!-- Mükemmelin sonu hiçliktir. -->
+<!-- Mükemmelin sonu hiçliktir, iyi ki kitaplarım var. -->
